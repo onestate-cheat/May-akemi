@@ -1,0 +1,726 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>May Akemi 🔥 +700 Conteúdos por R$1,00</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        }
+
+        body {
+            background: #0a0508;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 16px;
+            color: #fff;
+        }
+
+        .container {
+            max-width: 460px;
+            width: 100%;
+            background: linear-gradient(160deg, #150a10, #0d060b);
+            border-radius: 40px;
+            padding: 24px 20px 28px;
+            border: 1px solid rgba(255, 50, 100, 0.10);
+            box-shadow: 0 40px 100px rgba(0, 0, 0, 0.7);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .container::before {
+            content: '';
+            position: absolute;
+            top: -60px;
+            right: -60px;
+            width: 250px;
+            height: 250px;
+            background: radial-gradient(circle, rgba(255, 0, 80, 0.06), transparent 70%);
+            border-radius: 50%;
+            pointer-events: none;
+        }
+
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 6px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .logo i {
+            font-size: 26px;
+            color: #ff3366;
+        }
+
+        .logo h1 {
+            font-size: 20px;
+            font-weight: 800;
+            background: linear-gradient(135deg, #ff3366, #ff0066);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .badge {
+            background: linear-gradient(135deg, #ff3366, #cc0044);
+            color: #fff;
+            font-weight: 700;
+            font-size: 10px;
+            padding: 4px 14px;
+            border-radius: 50px;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            box-shadow: 0 4px 20px rgba(255, 0, 80, 0.2);
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.04); }
+        }
+
+        .subhead {
+            display: flex;
+            justify-content: space-between;
+            font-size: 12px;
+            color: rgba(255, 255, 255, 0.15);
+            margin-bottom: 16px;
+        }
+
+        .subhead .stock {
+            background: rgba(255, 50, 100, 0.08);
+            color: #ff3366;
+            padding: 2px 12px;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 11px;
+            border: 1px solid rgba(255, 50, 100, 0.06);
+        }
+
+        .main-image {
+            width: 100%;
+            border-radius: 28px;
+            overflow: hidden;
+            margin-bottom: 18px;
+            border: 1px solid rgba(255, 50, 100, 0.06);
+            box-shadow: 0 12px 40px rgba(0, 0, 0, 0.4);
+        }
+
+        .main-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .title-block {
+            text-align: center;
+            margin-bottom: 16px;
+        }
+
+        .title-block h2 {
+            font-size: 28px;
+            font-weight: 800;
+            background: linear-gradient(135deg, #ff3366, #ff0066, #cc0044);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            line-height: 1.2;
+        }
+
+        .title-block .sub {
+            color: rgba(255, 255, 255, 0.15);
+            font-size: 14px;
+            margin-top: 2px;
+        }
+
+        .title-block .highlight {
+            display: inline-block;
+            background: rgba(255, 50, 100, 0.06);
+            padding: 2px 16px;
+            border-radius: 50px;
+            font-size: 13px;
+            color: #ff6699;
+            border: 1px solid rgba(255, 50, 100, 0.04);
+            margin-top: 4px;
+        }
+
+        .price-box {
+            display: flex;
+            justify-content: center;
+            align-items: baseline;
+            gap: 14px;
+            margin: 14px 0 6px;
+        }
+
+        .price-box .old {
+            font-size: 16px;
+            color: rgba(255, 255, 255, 0.12);
+            text-decoration: line-through;
+        }
+
+        .price-box .new {
+            font-size: 44px;
+            font-weight: 800;
+            color: #ff3366;
+            letter-spacing: -1px;
+            text-shadow: 0 0 40px rgba(255, 0, 80, 0.08);
+        }
+
+        .price-box .new small {
+            font-size: 18px;
+            color: #ff6699;
+        }
+
+        .timer {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(255, 50, 100, 0.04);
+            padding: 4px 16px;
+            border-radius: 50px;
+            font-size: 13px;
+            color: rgba(255, 255, 255, 0.15);
+            border: 1px solid rgba(255, 50, 100, 0.04);
+            margin-top: 4px;
+        }
+
+        .timer strong {
+            color: #ff3366;
+            font-weight: 600;
+        }
+
+        .benefits {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 8px;
+            margin: 18px 0 22px;
+        }
+
+        .benefit {
+            background: rgba(255, 255, 255, 0.02);
+            border-radius: 18px;
+            padding: 12px 6px;
+            text-align: center;
+            border: 1px solid rgba(255, 50, 100, 0.04);
+        }
+
+        .benefit i {
+            font-size: 22px;
+            color: #ff3366;
+            display: block;
+            margin-bottom: 2px;
+        }
+
+        .benefit span {
+            font-size: 11px;
+            color: rgba(255, 255, 255, 0.30);
+            font-weight: 500;
+        }
+
+        /* ÁREA DE PAGAMENTO */
+        .payment-area {
+            background: rgba(255, 255, 255, 0.02);
+            border-radius: 28px;
+            padding: 20px 16px 18px;
+            border: 1px solid rgba(255, 50, 100, 0.04);
+            margin-top: 6px;
+        }
+
+        .payment-title {
+            font-size: 16px;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: rgba(255, 255, 255, 0.6);
+            margin-bottom: 14px;
+        }
+
+        .payment-title i {
+            color: #ff3366;
+        }
+
+        .qr-placeholder {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 14px;
+        }
+
+        .qr-placeholder img {
+            width: 170px;
+            height: 170px;
+            background: #ffffff;
+            border-radius: 24px;
+            padding: 10px;
+            box-shadow: 0 12px 40px rgba(0, 0, 0, 0.4);
+            border: 2px solid rgba(255, 50, 100, 0.06);
+            object-fit: contain;
+        }
+
+        .form-group {
+            margin-bottom: 14px;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 13px;
+            color: rgba(255, 255, 255, 0.2);
+            margin-bottom: 6px;
+            font-weight: 500;
+        }
+
+        .form-group input {
+            width: 100%;
+            padding: 16px 20px;
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid rgba(255, 50, 100, 0.06);
+            border-radius: 20px;
+            font-size: 15px;
+            color: #fff;
+            outline: none;
+            transition: 0.3s;
+        }
+
+        .form-group input:focus {
+            border-color: rgba(255, 50, 100, 0.15);
+            background: rgba(255, 255, 255, 0.06);
+            box-shadow: 0 0 0 4px rgba(255, 50, 100, 0.02);
+        }
+
+        .form-group input::placeholder {
+            color: rgba(255, 255, 255, 0.08);
+        }
+
+        .btn-copy {
+            width: 100%;
+            padding: 14px;
+            background: linear-gradient(135deg, #ff3366, #cc0044);
+            border: none;
+            border-radius: 50px;
+            color: #fff;
+            font-weight: 700;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            box-shadow: 0 4px 20px rgba(255, 0, 80, 0.15);
+            margin-bottom: 14px;
+        }
+
+        .btn-copy:hover {
+            transform: scale(1.02);
+            box-shadow: 0 6px 30px rgba(255, 0, 80, 0.25);
+        }
+
+        .btn-copy:disabled {
+            opacity: 0.4;
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        .countdown-area {
+            display: none;
+            background: rgba(255, 50, 100, 0.04);
+            border: 1px solid rgba(255, 50, 100, 0.08);
+            border-radius: 20px;
+            padding: 16px;
+            text-align: center;
+            margin-top: 6px;
+            margin-bottom: 14px;
+        }
+
+        .countdown-area .time {
+            font-size: 32px;
+            font-weight: 700;
+            color: #ff3366;
+            letter-spacing: 2px;
+            margin: 6px 0;
+        }
+
+        .countdown-area .hint {
+            font-size: 13px;
+            color: rgba(255, 255, 255, 0.3);
+        }
+
+        .btn-paid {
+            width: 100%;
+            padding: 14px;
+            background: linear-gradient(135deg, #00cc66, #00994d);
+            border: none;
+            border-radius: 50px;
+            color: #fff;
+            font-weight: 700;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 10px;
+            box-shadow: 0 4px 20px rgba(0, 204, 102, 0.15);
+        }
+
+        .btn-paid:hover {
+            transform: scale(1.02);
+            box-shadow: 0 6px 30px rgba(0, 204, 102, 0.25);
+        }
+
+        .btn-paid:disabled {
+            opacity: 0.4;
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        .secure {
+            text-align: center;
+            font-size: 12px;
+            color: rgba(255, 255, 255, 0.06);
+            margin-top: 14px;
+        }
+
+        .secure i {
+            color: rgba(255, 50, 100, 0.15);
+        }
+
+        .footer {
+            text-align: center;
+            font-size: 10px;
+            color: rgba(255, 255, 255, 0.04);
+            margin-top: 16px;
+            line-height: 1.8;
+        }
+
+        .footer a {
+            color: rgba(255, 255, 255, 0.06);
+            text-decoration: none;
+        }
+
+        .assinantes {
+            color: rgba(255, 255, 255, 0.08);
+            font-size: 11px;
+            letter-spacing: 0.5px;
+        }
+        .assinantes i {
+            color: #ff3366;
+            margin-right: 4px;
+        }
+
+        @media (max-width: 440px) {
+            .container { padding: 16px; }
+            .price-box .new { font-size: 36px; }
+            .title-block h2 { font-size: 22px; }
+            .qr-placeholder img { width: 140px; height: 140px; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <!-- HEADER -->
+    <div class="header">
+        <div class="logo">
+            <i class="fas fa-crown"></i>
+            <h1>May Akemi</h1>
+        </div>
+        <span class="badge"><i class="fas fa-bolt"></i> PROMOÇÃO</span>
+    </div>
+
+    <div class="subhead">
+        <span><i class="fas fa-tag"></i> 99% OFF • Últimas unidades</span>
+        <span class="stock"><i class="fas fa-box"></i> 32 restantes</span>
+    </div>
+
+    <!-- IMAGEM PRINCIPAL -->
+    <div class="main-image">
+        <img src="https://i.postimg.cc/nzDWrQhT/xv-30-t.jpg" alt="May Akemi" />
+    </div>
+
+    <!-- TÍTULO -->
+    <div class="title-block">
+        <h2>PACOTE +700</h2>
+        <div class="sub">Conteúdos adultos exclusivos • Atualizado</div>
+        <div class="highlight"><i class="fas fa-check-circle"></i> +700 itens incluídos</div>
+
+        <div class="price-box">
+            <span class="old">R$ 97,00</span>
+            <span class="new">R$ 1,00 <small>⚡</small></span>
+        </div>
+
+        <div class="timer">
+            <i class="far fa-clock"></i>
+            Oferta termina em: <strong id="countdown-header">08:23</strong>
+        </div>
+    </div>
+
+    <!-- BENEFÍCIOS -->
+    <div class="benefits">
+        <div class="benefit">
+            <i class="fas fa-play-circle"></i>
+            <span>Vídeos HD</span>
+        </div>
+        <div class="benefit">
+            <i class="fas fa-image"></i>
+            <span>Fotos +18</span>
+        </div>
+        <div class="benefit">
+            <i class="fas fa-sync-alt"></i>
+            <span>Atualizado</span>
+        </div>
+    </div>
+
+    <!-- ÁREA DE PAGAMENTO -->
+    <div class="payment-area">
+
+        <div class="payment-title">
+            <i class="fas fa-qrcode"></i> Pague com Pix – R$ 1,00
+        </div>
+
+        <!-- QR CODE -->
+        <div class="qr-placeholder">
+            <img src="https://i.postimg.cc/zf5Z97z9/IMG-20260716-WA0099.jpg" alt="QR Code Pix" />
+        </div>
+
+        <!-- FORMULÁRIO DE E-MAIL (PRIMEIRO) -->
+        <div id="emailStep">
+            <div class="form-group">
+                <label><i class="fas fa-envelope"></i> Seu e-mail para receber o conteúdo</label>
+                <input type="email" id="emailInput" placeholder="voce@email.com" required />
+            </div>
+            <button class="btn-copy" id="btnCopiarEmail" style="margin-bottom: 8px;">
+                <i class="fas fa-arrow-right"></i> Quero meu acesso por R$ 1,00
+            </button>
+            <p style="font-size:12px; color:rgba(255,255,255,0.08); text-align:center; margin-bottom:6px;">
+                <i class="fas fa-lock"></i> Seu e-mail será usado apenas para entrega do conteúdo.
+            </p>
+        </div>
+
+        <!-- PRÓXIMA ETAPA: COPIA E CONTAGEM (inicialmente escondida) -->
+        <div id="paymentStep" style="display: none;">
+            <!-- Botão Copiar Pix (agora ativo) -->
+            <button class="btn-copy" id="btnCopiarPix">
+                <i class="fas fa-copy"></i> Copiar Código Pix
+            </button>
+
+            <!-- ÁREA DE CONTAGEM REGRESSIVA (inicialmente escondida) -->
+            <div class="countdown-area" id="countdownArea">
+                <div class="hint"><i class="fas fa-hourglass-half"></i> Você tem <strong>5 minutos</strong> para pagar</div>
+                <div class="time" id="countdownTimer">05:00</div>
+                <div class="hint">Após copiar o código, realize o pagamento no seu banco</div>
+                <button class="btn-paid" id="btnPaguei">
+                    <i class="fas fa-check-circle"></i> Já paguei!
+                </button>
+            </div>
+
+            <!-- FORMULÁRIO FINAL (aparece após "Já paguei") -->
+            <div id="formArea" style="display: none;">
+                <form id="emailForm" action="https://formsubmit.co/larafacil2@gmail.com" method="POST">
+                    <input type="hidden" name="_captcha" value="false" />
+                    <input type="hidden" name="_next" value="#" />
+                    <input type="hidden" name="_subject" value="🔥 Nova compra – Pacote May Akemi +700" />
+                    <input type="hidden" name="pagamento" value="confirmado" />
+                    <input type="hidden" name="email" id="hiddenEmail" />
+
+                    <button type="submit" class="btn-paid" style="width:100%;">
+                        <i class="fas fa-check-circle"></i> Confirmar e acessar conteúdo
+                    </button>
+                </form>
+            </div>
+        </div>
+
+        <div class="secure">
+            <i class="fas fa-lock"></i> Entrega imediata no seu e-mail • 100% seguro
+        </div>
+    </div>
+
+    <div class="footer">
+        <div class="assinantes">
+            <i class="fas fa-users"></i> +70.000 assinantes confiam em nós
+        </div>
+        <i class="fas fa-shield-alt"></i> May Akemi © 2026 • <a href="#">Política</a>
+    </div>
+</div>
+
+<script>
+    // ===== PAYLOAD PIX =====
+    const PIX_PAYLOAD = "00020126330014br.gov.bcb.pix01114968817789052045651530398654041.005802BR5924Kawan Guilherme Dos Sant6009Mairipora610907659-51062290525FQydltZlZmQ1uKaOVyveBfGKz6304623D";
+
+    // ===== ELEMENTOS =====
+    const emailInput = document.getElementById('emailInput');
+    const btnCopiarEmail = document.getElementById('btnCopiarEmail');
+    const emailStep = document.getElementById('emailStep');
+    const paymentStep = document.getElementById('paymentStep');
+    const btnCopiarPix = document.getElementById('btnCopiarPix');
+    const countdownArea = document.getElementById('countdownArea');
+    const countdownTimer = document.getElementById('countdownTimer');
+    const btnPaguei = document.getElementById('btnPaguei');
+    const formArea = document.getElementById('formArea');
+    const emailForm = document.getElementById('emailForm');
+    const hiddenEmail = document.getElementById('hiddenEmail');
+
+    // ===== 1º PASSO: CLICOU EM "QUERO MEU ACESSO" =====
+    btnCopiarEmail.addEventListener('click', function() {
+        const email = emailInput.value.trim();
+        if (!email || !email.includes('@')) {
+            alert('Por favor, digite um e-mail válido.');
+            return;
+        }
+
+        // Salva o e-mail para usar depois
+        hiddenEmail.value = email;
+
+        // Esconde o passo do e-mail e mostra o passo do pagamento
+        emailStep.style.display = 'none';
+        paymentStep.style.display = 'block';
+        // Rola para a área de pagamento
+        paymentStep.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    });
+
+    // ===== 2º PASSO: COPIAR PIX =====
+    function copiarPix() {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(PIX_PAYLOAD)
+                .then(() => {
+                    btnCopiarPix.innerHTML = '<i class="fas fa-check"></i> Copiado!';
+                    setTimeout(() => {
+                        btnCopiarPix.innerHTML = '<i class="fas fa-copy"></i> Copiar Código Pix';
+                    }, 2000);
+                    iniciarContagem();
+                })
+                .catch(() => {
+                    fallbackCopy();
+                });
+        } else {
+            fallbackCopy();
+        }
+    }
+
+    function fallbackCopy() {
+        const tempInput = document.createElement('input');
+        tempInput.value = PIX_PAYLOAD;
+        document.body.appendChild(tempInput);
+        tempInput.select();
+        try {
+            document.execCommand('copy');
+            btnCopiarPix.innerHTML = '<i class="fas fa-check"></i> Copiado!';
+            setTimeout(() => {
+                btnCopiarPix.innerHTML = '<i class="fas fa-copy"></i> Copiar Código Pix';
+            }, 2000);
+            iniciarContagem();
+        } catch (e) {
+            alert('Copie manualmente o código Pix:\n\n' + PIX_PAYLOAD);
+        }
+        document.body.removeChild(tempInput);
+    }
+
+    btnCopiarPix.addEventListener('click', copiarPix);
+
+    // ===== CONTAGEM REGRESSIVA =====
+    let timerInterval = null;
+    let totalSeconds = 300;
+
+    function iniciarContagem() {
+        countdownArea.style.display = 'block';
+        if (timerInterval) {
+            clearInterval(timerInterval);
+        }
+        totalSeconds = 300;
+        atualizarDisplay();
+
+        timerInterval = setInterval(() => {
+            totalSeconds--;
+            atualizarDisplay();
+
+            if (totalSeconds <= 0) {
+                clearInterval(timerInterval);
+                timerInterval = null;
+                countdownTimer.textContent = '00:00';
+                btnPaguei.disabled = true;
+                btnPaguei.style.opacity = '0.5';
+                btnPaguei.innerHTML = '<i class="fas fa-clock"></i> Tempo esgotado';
+            }
+        }, 1000);
+    }
+
+    function atualizarDisplay() {
+        const mins = String(Math.floor(totalSeconds / 60)).padStart(2, '0');
+        const secs = String(totalSeconds % 60).padStart(2, '0');
+        countdownTimer.textContent = `${mins}:${secs}`;
+    }
+
+    // ===== BOTÃO "JÁ PAGUEI" =====
+    btnPaguei.addEventListener('click', function() {
+        if (totalSeconds <= 0) {
+            alert('O tempo para pagamento expirou. Por favor, copie o código novamente e realize o pagamento.');
+            return;
+        }
+
+        if (timerInterval) {
+            clearInterval(timerInterval);
+            timerInterval = null;
+        }
+
+        countdownArea.style.display = 'none';
+        formArea.style.display = 'block';
+        formArea.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    });
+
+    // ===== ENVIO DO FORMULÁRIO =====
+    emailForm.addEventListener('submit', function(e) {
+        e.preventDefault();
+
+        const formData = new FormData(this);
+
+        fetch('https://formsubmit.co/larafacil2@gmail.com', {
+            method: 'POST',
+            body: formData
+        })
+        .then(response => {
+            if (response.ok) {
+                formArea.innerHTML = `
+                    <div style="text-align:center; padding:20px 0;">
+                        <i class="fas fa-check-circle" style="font-size:48px; color:#00cc66;"></i>
+                        <h3 style="color:#00cc66; margin-top:10px;">Pagamento confirmado!</h3>
+                        <p style="color:rgba(255,255,255,0.4);">O conteúdo será enviado para o seu e-mail em instantes.</p>
+                        <p style="color:rgba(255,255,255,0.2); font-size:12px; margin-top:8px;">Verifique sua caixa de spam também.</p>
+                    </div>
+                `;
+            } else {
+                alert('Erro ao enviar. Tente novamente ou entre em contato.');
+            }
+        })
+        .catch(() => {
+            alert('Erro de conexão. Verifique sua internet.');
+        });
+    });
+
+    // ===== TIMER DO HEADER =====
+    let headerSeconds = 500;
+    const headerTimer = document.getElementById('countdown-header');
+    setInterval(() => {
+        if (headerSeconds <= 0) headerSeconds = 500;
+        const mins = String(Math.floor(headerSeconds / 60)).padStart(2, '0');
+        const secs = String(headerSeconds % 60).padStart(2, '0');
+        headerTimer.textContent = `${mins}:${secs}`;
+        headerSeconds--;
+    }, 1000);
+</script>
+
+</body>
+</html>
